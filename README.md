@@ -1,16 +1,22 @@
-## Hi there 👋
+# Ahmad Sabagh | أحمد سبّاغ
 
-<!--
-**AhmadowMP3/AhmadowMP3** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Syrian developer, AI engineer and doctor from Aleppo, Syria.**
 
-Here are some ideas to get you started:
+I have been programming since 2018 and build websites, online stores, mobile apps, CRM/ERP systems and AI assistants, Arabic first. I have also trained 660+ students in AI.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+مبرمج سوري ومهندس ذكاء اصطناعي وطبيب من حلب. أبني المواقع والتطبيقات وأنظمة CRM وERP وحلول الذكاء الاصطناعي.
+
+## Projects
+
+- [Pipeline Check](https://github.com/AhmadowMP3/Pipeline-checker-skill): a Claude Code skill that tests a web app like a human QA engineer
+- [Syrian Lira API](https://github.com/AhmadowMP3/syrian-lira-api): the USD to SYP rate as a simple JSON API
+- [Dexotron](https://dexotron.com): bilingual website for an AI automation company
+- [Clapital](https://clapital.co): website for an AI video production company
+
+## Tech
+
+React · Next.js · TypeScript · Node.js · Flutter · Tailwind CSS · Three.js · Python
+
+## Contact
+
+[Website](https://www.ahmadsabagh.com/about) · [Services](https://www.ahmadsabagh.com/services/syrian-developer?lang=en) · [LinkedIn](https://www.linkedin.com/in/ahmad-sabagh/)
