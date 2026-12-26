@@ -1,10 +1,10 @@
 # Ahmad Sabagh | أحمد سبّاغ
 
-**Syrian developer, AI engineer and doctor from Aleppo, Syria.**
+**Syrian developer, AI engineer and doctor based in Aleppo, Syria.**
 
 I have been programming since 2018 and build websites, online stores, mobile apps, CRM/ERP systems and AI assistants, Arabic first. I have also trained 660+ students in AI.
 
-مبرمج سوري ومهندس ذكاء اصطناعي وطبيب من حلب. أبني المواقع والتطبيقات وأنظمة CRM وERP وحلول الذكاء الاصطناعي.
+مبرمج سوري ومهندس ذكاء اصطناعي وطبيب في حلب. أبني المواقع والتطبيقات وأنظمة CRM وERP وحلول الذكاء الاصطناعي.
 
 ## Projects
 
